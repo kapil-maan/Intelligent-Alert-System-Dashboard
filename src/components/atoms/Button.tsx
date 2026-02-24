@@ -1,12 +1,9 @@
 import { forwardRef, ButtonHTMLAttributes } from 'react';
 import { Loader2 } from 'lucide-react';
 
-// ============================================
 // BUTTON COMPONENT
-// CONCEPT: forwardRef — allows parent components to get a reference
-// to the underlying <button> element. Needed for focus management,
-// tooltip positioning, etc.
-// ============================================
+// forwardRef: allows parent components to get a reference
+// to the underlying <button> element. Needed for focus management, tooltip positioning, etc.
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: 'primary' | 'secondary' | 'danger' | 'ghost';

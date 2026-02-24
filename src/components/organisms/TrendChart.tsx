@@ -14,12 +14,11 @@ import { Skeleton } from '@/components/atoms/Skeleton';
 import { format, parseISO, startOfWeek } from 'date-fns';
 import { TrendDataPoint } from '@/types';
 
-// ============================================
+
 // TREND OVER TIME CHART
 // Line chart showing daily/weekly alert trends
-// CONCEPT: ResponsiveContainer from Recharts automatically
+// ResponsiveContainer from Recharts automatically
 // resizes the chart to fit its parent container
-// ============================================
 
 export function TrendChart() {
   const { data: trendData, isLoading } = useTrendData();

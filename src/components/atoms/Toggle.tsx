@@ -1,8 +1,5 @@
-// ============================================
 // TOGGLE SWITCH
-// Accessible toggle with ARIA attributes
-// Used for enabling/disabling rules
-// ============================================
+// Accessible toggle with ARIA attributes, used for enabling/disabling rules
 
 interface ToggleProps {
   checked: boolean;

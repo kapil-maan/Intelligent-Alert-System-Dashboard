@@ -1,13 +1,10 @@
 import { AlertStatus } from '@/types';
 import { STATUS_CONFIG } from '@/constants';
 
-// ============================================
 // STATUS BADGE
 // A tiny, reusable component that shows alert status
-// CONCEPT: "Presentational Component" — it only renders UI
-// It has NO business logic, NO API calls, NO state management
+// "Presentational Component" — it only renders UI. It has NO business logic, NO API calls, NO state management
 // It receives props and renders them. That's it.
-// ============================================
 
 interface StatusBadgeProps {
   status: AlertStatus;

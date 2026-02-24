@@ -1,10 +1,9 @@
 import { Alert, AlertFilters, DashboardSummary, PaginatedResponse, TopOffender, TrendDataPoint } from '@/types';
 
-// ============================================
 // ALERT API SERVICE
 // Pure functions that make HTTP calls
-// No React code here — just fetch calls
-// ============================================
+// here are just fetch calls
+
 
 const BASE_URL = '/api';
 

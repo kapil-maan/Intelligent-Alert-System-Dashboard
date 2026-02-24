@@ -1,9 +1,6 @@
-// ============================================
 // SKELETON LOADER
-// Shows a pulsing placeholder while content loads
-// CONCEPT: Skeleton screens are better than spinners because they
+// Shows a pulsing placeholder while content loads Skeleton screens are better than spinners because they
 // show the SHAPE of content to come, reducing perceived load time.
-// ============================================
 
 interface SkeletonProps {
   className?: string;

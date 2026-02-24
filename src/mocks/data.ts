@@ -1,9 +1,7 @@
 import { Alert, AlertMetadata, AlertSeverity, AlertSourceType, AlertStatus, EscalationRule, StateTransition, TopOffender, TrendDataPoint } from '@/types';
 
-// ============================================
 // MOCK DATA GENERATORS
 // These create realistic-looking data for our dashboard
-// ============================================
 
 const DRIVER_NAMES = [
   'Rajesh Kumar', 'Amit Sharma', 'Vikram Singh', 'Suresh Patel', 'Manoj Verma',
@@ -144,9 +142,8 @@ function generateTransitions(status: AlertStatus, createdAt: string): StateTrans
   return transitions;
 }
 
-// ============================================
-// GENERATE 200 ALERTS
-// ============================================
+// GENERATE ALERTS 200
+
 export function generateAlerts(count: number = 200): Alert[] {
   const alerts: Alert[] = [];
   const severities: AlertSeverity[] = ['CRITICAL', 'WARNING', 'INFO'];
@@ -180,9 +177,8 @@ export function generateAlerts(count: number = 200): Alert[] {
   return alerts.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
 }
 
-// ============================================
 // GENERATE ESCALATION RULES
-// ============================================
+
 export function generateRules(): EscalationRule[] {
   return [
     {
@@ -238,9 +234,8 @@ export function generateRules(): EscalationRule[] {
   ];
 }
 
-// ============================================
 // GENERATE TREND DATA
-// ============================================
+
 export function generateTrendData(days: number = 30): TrendDataPoint[] {
   const data: TrendDataPoint[] = [];
   const now = new Date();
@@ -261,9 +256,8 @@ export function generateTrendData(days: number = 30): TrendDataPoint[] {
   return data;
 }
 
-// ============================================
 // COMPUTE TOP OFFENDERS FROM ALERTS
-// ============================================
+
 export function computeTopOffenders(alerts: Alert[]): TopOffender[] {
   const driverMap = new Map<string, {
     driverName: string;

@@ -2,11 +2,9 @@ import { AlertSeverity, AlertSourceType, AlertStatus } from '@/types';
 import { Filter, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/atoms/Button';
 
-// ============================================
 // FILTER BAR
 // Provides dropdowns for filtering the alert table
 // These are "controlled components" — their values come from props
-// ============================================
 
 interface FilterBarProps {
   severity?: AlertSeverity;

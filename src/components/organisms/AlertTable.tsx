@@ -8,12 +8,9 @@ import { SourceTypeBadge } from '@/components/atoms/SourceTypeBadge';
 import { Skeleton } from '@/components/atoms/Skeleton';
 import { EmptyState } from '@/components/atoms/EmptyState';
 
-// ============================================
 // ALERT TABLE
 // The main data table — highly optimized
-// CONCEPT: memo() — React.memo prevents re-renders when props
-// haven't changed. For a table with 100+ rows, this matters A LOT.
-// ============================================
+// memo() — React.memo prevents re-renders when props haven't changed.
 
 interface AlertTableProps {
   alerts: Alert[];
@@ -24,7 +21,7 @@ interface AlertTableProps {
   onAlertClick: (alertId: string) => void;
 }
 
-// Memoized row component — only re-renders when THIS row's data changes
+// Memoized row component, only re-renders when THIS row's data changes
 const AlertRow = memo(function AlertRow({
   alert,
   onAlertClick,

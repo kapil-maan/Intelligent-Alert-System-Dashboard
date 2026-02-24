@@ -2,11 +2,10 @@ import { ReactNode, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { LayoutDashboard, Settings, Bell, Menu, X, Activity } from 'lucide-react';
 
-// ============================================
 // APP LAYOUT
 // Provides consistent navigation and structure
 // Responsive: collapsible sidebar on mobile
-// ============================================
+
 
 interface LayoutProps {
   children: ReactNode;

@@ -1,12 +1,10 @@
 import { useEffect, useRef, ReactNode } from 'react';
 import { X } from 'lucide-react';
 
-// ============================================
 // MODAL COMPONENT
-// CONCEPT: Focus Trap — when a modal is open, pressing Tab should
+// Focus Trap — when a modal is open, pressing Tab should
 // cycle through elements INSIDE the modal only, not the page behind it.
 // This is critical for ACCESSIBILITY (WCAG 2.1).
-// ============================================
 
 interface ModalProps {
   isOpen: boolean;

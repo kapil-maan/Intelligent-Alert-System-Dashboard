@@ -1,10 +1,9 @@
 import { Skeleton } from '@/components/atoms/Skeleton';
 
-// ============================================
 // SEVERITY BREAKDOWN BAR
 // A horizontal stacked bar showing Critical/Warning/Info ratio
 // Visual representation of alert severity distribution
-// ============================================
+
 
 interface SeverityBarProps {
   critical: number;

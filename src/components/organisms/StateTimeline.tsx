@@ -2,12 +2,10 @@ import { format } from 'date-fns';
 import { StateTransition } from '@/types';
 import { Bot, User, ArrowRight } from 'lucide-react';
 
-// ============================================
 // STATE TRANSITION TIMELINE
 // Vertical stepper showing the lifecycle of an alert
-// CONCEPT: Visual distinction between auto vs manual transitions
+// Visual distinction between auto vs manual transitions
 // helps ops teams understand what the system did vs what humans did
-// ============================================
 
 interface StateTimelineProps {
   transitions: StateTransition[];

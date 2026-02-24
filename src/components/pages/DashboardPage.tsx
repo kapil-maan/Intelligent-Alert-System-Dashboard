@@ -15,13 +15,11 @@ import { TrendChart } from '@/components/organisms/TrendChart';
 import { DistributionCharts } from '@/components/organisms/DistributionCharts';
 import { AutoClosedPanel } from '@/components/organisms/AutoClosedPanel';
 
-// ============================================
 // DASHBOARD PAGE
-// The main landing view — Command Center
-// CONCEPT: This is a "Page" component in atomic design.
+// The main landing view, Command Center
+// This is a "Page" component in atomic design.
 // It composes organisms and molecules together.
 // It handles page-level state coordination.
-// ============================================
 
 export function DashboardPage() {
   const { data: summary, isLoading: summaryLoading } = useDashboardSummary();

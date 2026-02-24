@@ -1,7 +1,7 @@
-// ============================================
+
 // APPLICATION CONSTANTS
 // Centralized constants prevent magic strings/numbers
-// ============================================
+
 
 export const SEVERITY_CONFIG = {
   CRITICAL: { label: 'Critical', color: 'bg-red-500', textColor: 'text-red-700', bgLight: 'bg-red-50', border: 'border-red-200' },

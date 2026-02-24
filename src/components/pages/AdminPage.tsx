@@ -1,9 +1,6 @@
 import { RuleList } from '@/components/organisms/RuleList';
 
-// ============================================
-// ADMIN PAGE
-// Rule Configuration UI for operations admins
-// ============================================
+// ADMIN PAGE : Rule Configuration UI for operations admins
 
 export function AdminPage() {
   return (

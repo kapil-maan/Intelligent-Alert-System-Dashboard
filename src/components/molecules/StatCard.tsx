@@ -2,12 +2,12 @@ import { ReactNode } from 'react';
 import { Skeleton } from '@/components/atoms/Skeleton';
 import { TrendingUp, TrendingDown } from 'lucide-react';
 
-// ============================================
-// STAT CARD
+
+// Stat Card
 // Displays a single metric with label, value, icon
 // Used in the Command Center Overview section
-// CONCEPT: Molecule = combination of atoms + some layout logic
-// ============================================
+// Molecule = combination of atoms + some layout logic
+
 
 interface StatCardProps {
   title: string;

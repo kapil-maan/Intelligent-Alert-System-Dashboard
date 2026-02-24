@@ -5,17 +5,13 @@ import { Layout } from '@/components/templates/Layout';
 import { DashboardPage } from '@/components/pages/DashboardPage';
 import { AdminPage } from '@/components/pages/AdminPage';
 
-// ============================================
+
 // APP ROOT
 // Sets up all providers:
 // 1. QueryClientProvider — TanStack Query for data fetching
 // 2. BrowserRouter — React Router for navigation
 // 3. Toaster — Toast notifications
-//
-// CONCEPT: Provider Pattern — wrapping the app with providers
-// makes services available to ALL components via hooks.
-// No prop drilling needed.
-// ============================================
+
 
 // Create a QueryClient with sensible defaults
 const queryClient = new QueryClient({

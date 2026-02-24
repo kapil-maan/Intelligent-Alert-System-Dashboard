@@ -1,7 +1,5 @@
-// ============================================
 // ALERT TYPES
 // These define the shape of our core data
-// ============================================
 
 export type AlertSeverity = 'CRITICAL' | 'WARNING' | 'INFO';
 export type AlertStatus = 'OPEN' | 'ESCALATED' | 'AUTO_CLOSED' | 'RESOLVED';
@@ -23,9 +21,10 @@ export interface Alert {
   transitions: StateTransition[]; // Lifecycle history
 }
 
-// Discriminated union — different alert types carry different metadata
+// Discriminated union: different alert types carry different metadata
 // CONCEPT: This is a TypeScript pattern where the 'type' field determines
 // which other fields are available. It provides type safety.
+
 export type AlertMetadata =
   | { type: 'OVERSPEEDING'; speed: number; speedLimit: number; location: string }
   | { type: 'DOCUMENT_EXPIRY'; documentName: string; expiryDate: string; daysOverdue: number }
@@ -40,9 +39,9 @@ export interface StateTransition {
   isAutomatic: boolean;        // Was this done by the system or manually?
 }
 
-// ============================================
+
 // RULE TYPES
-// ============================================
+
 export interface EscalationRule {
   id: string;
   name: string;
@@ -57,9 +56,8 @@ export interface EscalationRule {
   updatedAt: string;
 }
 
-// ============================================
 // DASHBOARD SUMMARY TYPES
-// ============================================
+
 export interface DashboardSummary {
   totalOpen: number;
   escalatedCritical: number;
@@ -72,9 +70,8 @@ export interface DashboardSummary {
   };
 }
 
-// ============================================
 // TOP OFFENDER TYPE
-// ============================================
+
 export interface TopOffender {
   driverId: string;
   driverName: string;
@@ -83,9 +80,8 @@ export interface TopOffender {
   mostRecentAlertType: AlertSourceType;
 }
 
-// ============================================
 // TREND DATA FOR CHARTS
-// ============================================
+
 export interface TrendDataPoint {
   date: string;
   totalAlerts: number;
@@ -94,9 +90,8 @@ export interface TrendDataPoint {
   resolutions: number;
 }
 
-// ============================================
 // API RESPONSE TYPES
-// ============================================
+
 export interface PaginatedResponse<T> {
   data: T[];
   total: number;

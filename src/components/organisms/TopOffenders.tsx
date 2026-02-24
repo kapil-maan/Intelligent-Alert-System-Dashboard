@@ -6,11 +6,10 @@ import { Button } from '@/components/atoms/Button';
 import { AlertTriangle, Eye } from 'lucide-react';
 import { useAlertStore } from '@/store/useAlertStore';
 
-// ============================================
 // TOP OFFENDERS LEADERBOARD
 // Shows top 5 drivers with most open/escalated alerts
 // Quick-action to filter dashboard by specific driver
-// ============================================
+
 
 export function TopOffenders() {
   const { data: offenders, isLoading } = useTopOffenders();

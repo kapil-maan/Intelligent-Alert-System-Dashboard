@@ -15,11 +15,10 @@ import { useAlerts, useDashboardSummary } from '@/hooks/useAlerts';
 // import { useDashboardSummary } from '@/hooks/useAlerts';
 import { Skeleton } from '@/components/atoms/Skeleton';
 
-// ============================================
 // DISTRIBUTION CHARTS
 // Donut chart for severity + Bar chart for source module
 // These update when dashboard-level filters change
-// ============================================
+
 
 const SEVERITY_COLORS = ['#EF4444', '#F59E0B', '#3B82F6'];
 const SOURCE_COLORS = ['#8B5CF6', '#EC4899', '#14B8A6'];

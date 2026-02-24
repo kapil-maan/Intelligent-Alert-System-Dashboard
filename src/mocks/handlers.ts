@@ -2,18 +2,16 @@ import { http, HttpResponse, delay } from 'msw';
 import { generateAlerts, generateRules, generateTrendData, computeTopOffenders } from './data';
 import { Alert, AlertFilters, EscalationRule } from '@/types';
 
-// ============================================
 // MSW HANDLERS
 // These intercept HTTP requests and return mock data
 // Think of these as your "mock backend endpoints"
-// ============================================
 
 // Persistent data store (survives across requests within a session)
 let alerts: Alert[] = generateAlerts(200);
 let rules: EscalationRule[] = generateRules();
 
 export const handlers = [
-  // GET /api/alerts — with filtering, sorting, pagination
+  // get /api/alerts — with filtering, sorting, pagination
   http.get('/api/alerts', async ({ request }) => {
     await delay(300); // Simulate network latency
 
@@ -84,7 +82,7 @@ export const handlers = [
     });
   }),
 
-  // GET /api/alerts/:id — single alert detail
+  // get /api/alerts/:id — single alert detail
   http.get('/api/alerts/:id', async ({ params }) => {
     await delay(200);
     const alert = alerts.find(a => a.id === params.id);
@@ -96,7 +94,7 @@ export const handlers = [
     return HttpResponse.json(alert);
   }),
 
-  // PATCH /api/alerts/:id/resolve — manually resolve an alert
+  // patch /api/alerts/:id/resolve — manually resolve an alert
   http.patch('/api/alerts/:id/resolve', async ({ params }) => {
     await delay(500);
     const alertIndex = alerts.findIndex(a => a.id === params.id);
@@ -125,7 +123,7 @@ export const handlers = [
     return HttpResponse.json(alerts[alertIndex]);
   }),
 
-  // GET /api/dashboard/summary
+  // get /api/dashboard/summary
   http.get('/api/dashboard/summary', async () => {
     await delay(200);
 
@@ -151,19 +149,19 @@ export const handlers = [
     return HttpResponse.json(summary);
   }),
 
-  // GET /api/dashboard/top-offenders
+  // get /api/dashboard/top-offenders
   http.get('/api/dashboard/top-offenders', async () => {
     await delay(200);
     return HttpResponse.json(computeTopOffenders(alerts));
   }),
 
-  // GET /api/dashboard/trends
+  // get /api/dashboard/trends
   http.get('/api/dashboard/trends', async () => {
     await delay(300);
     return HttpResponse.json(generateTrendData(30));
   }),
 
-  // GET /api/alerts/auto-closed — for transparency panel
+  // get /api/alerts/auto-closed — for transparency panel
   http.get('/api/alerts/auto-closed', async ({ request }) => {
     await delay(200);
     const url = new URL(request.url);
@@ -181,7 +179,7 @@ export const handlers = [
     return HttpResponse.json(autoClosed);
   }),
 
-  // ============ RULES ENDPOINTS ============
+  // RULES ENDPOINTS
 
   // GET /api/rules
   http.get('/api/rules', async () => {
@@ -189,7 +187,7 @@ export const handlers = [
     return HttpResponse.json(rules);
   }),
 
-  // PUT /api/rules/:id
+  // Put /api/rules/:id
   http.put('/api/rules/:id', async ({ params, request }) => {
     await delay(500);
     const body = await request.json() as Partial<EscalationRule>;
@@ -208,7 +206,7 @@ export const handlers = [
     return HttpResponse.json(rules[ruleIndex]);
   }),
 
-  // PATCH /api/rules/:id/toggle
+  // Patch  /api/rules/:id/toggle
   http.patch('/api/rules/:id/toggle', async ({ params }) => {
     await delay(300);
     const ruleIndex = rules.findIndex(r => r.id === params.id);

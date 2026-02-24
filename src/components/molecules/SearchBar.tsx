@@ -1,12 +1,10 @@
 import { useState, useCallback } from 'react';
 import { Search, X } from 'lucide-react';
 
-// ============================================
 // SEARCH BAR
-// CONCEPT: Debouncing — We don't want to fire an API call on every
-// keystroke. Debouncing waits until the user STOPS typing for 300ms
+// Approach: Debouncing, We don't want to fire an API call on every keystroke. Debouncing waits until the user STOPS typing for 300ms
 // before triggering the search. This reduces API calls dramatically.
-// ============================================
+
 
 interface SearchBarProps {
   value: string;

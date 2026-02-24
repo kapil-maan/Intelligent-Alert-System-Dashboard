@@ -2,11 +2,11 @@ import { create } from 'zustand';
 import { AlertFilters } from '@/types';
 import { DEFAULT_PAGE_SIZE } from '@/constants';
 
-// ============================================
+
 // ALERT STORE
 // This holds GLOBAL state — things multiple components need
 // Local state (like "is this dropdown open?") stays in components
-// ============================================
+
 
 interface AlertStore {
   // Filter state — shared between filter controls and the data table
